@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:12:53.164Z",
+  "generatedAt": "2026-12-30T18:11:07.023Z",
   "indices": {
     "TWII": {
       "name": "加權指數",
@@ -8,7 +8,7 @@
       "changePct": 2.39,
       "prevClose": 37870.34,
       "date": "2026-12-29",
-      "asOf": "2026-12-30T17:12:53.778Z",
+      "asOf": "2026-12-30T18:11:07.882Z",
       "source": "TWSE FMTQIK"
     },
     "TWOII": {
@@ -18,59 +18,59 @@
       "changePct": -0.26,
       "prevClose": 300.75,
       "date": "2026-12-30",
-      "asOf": "2026-12-30T17:13:00.722Z",
+      "asOf": "2026-12-30T18:11:17.642Z",
       "source": "TPEX"
     },
     "DJI": {
       "name": "道瓊工業",
-      "price": 50086.28,
+      "price": 50030.21,
       "prevClose": 50455.94,
-      "change": -369.66,
-      "changePct": -0.7326,
+      "change": -425.73,
+      "changePct": -0.8438,
       "currency": "USD",
-      "asOf": "2026-12-30T17:12:59.000Z",
+      "asOf": "2026-12-30T18:11:17.000Z",
       "source": "Yahoo"
     },
     "GSPC": {
       "name": "S&P 500",
-      "price": 7346.12,
+      "price": 7329.96,
       "prevClose": 7393.4,
-      "change": -47.28,
-      "changePct": -0.6395,
+      "change": -63.44,
+      "changePct": -0.8581,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:00.000Z",
+      "asOf": "2026-12-30T18:11:17.000Z",
       "source": "Yahoo"
     },
     "IXIC": {
       "name": "納斯達克",
-      "price": 24758.582,
+      "price": 24680.523,
       "prevClose": 24936.332,
-      "change": -177.75,
-      "changePct": -0.7128,
+      "change": -255.809,
+      "changePct": -1.0258,
       "currency": "USD",
-      "asOf": "2026-12-30T17:12:58.000Z",
+      "asOf": "2026-12-30T18:11:17.000Z",
       "source": "Yahoo"
     },
     "SOX": {
       "name": "費城半導體",
-      "price": 9528.48,
+      "price": 9482.757,
       "prevClose": 9634.797,
-      "change": -106.317,
-      "changePct": -1.1035,
+      "change": -152.04,
+      "changePct": -1.578,
       "currency": "USD",
-      "asOf": "2026-12-30T17:12:58.000Z",
+      "asOf": "2026-12-30T18:11:17.000Z",
       "source": "Yahoo"
     }
   },
   "fx": {
     "USDTWD": {
       "name": "美元/台幣",
-      "price": 33.058,
+      "price": 33.048,
       "prevClose": 33.001,
-      "change": 0.057,
-      "changePct": 0.1727,
+      "change": 0.047,
+      "changePct": 0.1424,
       "currency": "TWD",
-      "asOf": "2026-12-30T17:12:58.000Z",
+      "asOf": "2026-12-30T18:09:33.000Z",
       "source": "Yahoo"
     }
   },
@@ -243,7 +243,7 @@
           null
         ]
       },
-      "asOf": "2026-12-30T17:13:00.988Z"
+      "asOf": "2026-12-30T18:11:18.038Z"
     },
     "TWOII": {
       "intra": {
@@ -466,7 +466,18 @@
           "1:00",
           "1:05",
           "1:10",
-          "1:12"
+          "1:15",
+          "1:20",
+          "1:25",
+          "1:30",
+          "1:35",
+          "1:40",
+          "1:45",
+          "1:50",
+          "1:55",
+          "2:00",
+          "2:05",
+          "2:09"
         ],
         "closes": [
           33.01599884033203,
@@ -673,8 +684,19 @@
           33.058998107910156,
           33.058998107910156,
           33.05799865722656,
-          33.05799865722656,
-          33.05799865722656
+          33.05500030517578,
+          33.051998138427734,
+          33.04199981689453,
+          33.04499816894531,
+          33.047000885009766,
+          33.047000885009766,
+          33.04800033569336,
+          33.04800033569336,
+          33.04800033569336,
+          33.047000885009766,
+          33.04899978637695,
+          33.04800033569336,
+          33.04800033569336
         ],
         "prevClose": 33.001
       },
@@ -727,10 +749,10 @@
           null,
           32.98500061035156,
           33.060699462890625,
-          33.05799865722656
+          33.04800033569336
         ]
       },
-      "asOf": "2026-12-30T17:13:01.069Z"
+      "asOf": "2026-12-30T18:11:18.151Z"
     }
   },
   "tw": {
@@ -31611,111 +31633,111 @@
   },
   "us": {
     "AAPL": {
-      "price": 340.01,
+      "price": 339.015,
       "prevClose": 343.4,
-      "change": -3.39,
-      "changePct": -0.9872,
+      "change": -4.385,
+      "changePct": -1.2769,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:04.000Z",
+      "asOf": "2026-12-30T18:11:24.000Z",
       "source": "Yahoo"
     },
     "MSFT": {
-      "price": 462.6,
+      "price": 460.46,
       "prevClose": 461.84,
-      "change": 0.76,
-      "changePct": 0.1646,
+      "change": -1.38,
+      "changePct": -0.2988,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:06.000Z",
+      "asOf": "2026-12-30T18:11:25.000Z",
       "source": "Yahoo"
     },
     "NVDA": {
-      "price": 136.81,
+      "price": 136.48,
       "prevClose": 140.11,
-      "change": -3.3,
-      "changePct": -2.3553,
+      "change": -3.63,
+      "changePct": -2.5908,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:05.000Z",
+      "asOf": "2026-12-30T18:11:25.000Z",
       "source": "Yahoo"
     },
     "GOOGL": {
-      "price": 281.53,
+      "price": 281.168,
       "prevClose": 285.55,
-      "change": -4.02,
-      "changePct": -1.4078,
+      "change": -4.382,
+      "changePct": -1.5346,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:05.000Z",
+      "asOf": "2026-12-30T18:11:24.000Z",
       "source": "Yahoo"
     },
     "AMZN": {
-      "price": 273.06,
+      "price": 271.665,
       "prevClose": 273.99,
-      "change": -0.93,
-      "changePct": -0.3394,
+      "change": -2.325,
+      "changePct": -0.8486,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:06.000Z",
+      "asOf": "2026-12-30T18:11:25.000Z",
       "source": "Yahoo"
     },
     "META": {
-      "price": 706.4,
+      "price": 703.67,
       "prevClose": 722.07,
-      "change": -15.67,
-      "changePct": -2.1701,
+      "change": -18.4,
+      "changePct": -2.5482,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:03.000Z",
+      "asOf": "2026-12-30T18:11:22.000Z",
       "source": "Yahoo"
     },
     "TSLA": {
-      "price": 384.94,
+      "price": 383.272,
       "prevClose": 384.24,
-      "change": 0.7,
-      "changePct": 0.1822,
+      "change": -0.968,
+      "changePct": -0.2519,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:06.000Z",
+      "asOf": "2026-12-30T18:11:25.000Z",
       "source": "Yahoo"
     },
     "AVGO": {
-      "price": 396.06,
+      "price": 394.645,
       "prevClose": 397.98,
-      "change": -1.92,
-      "changePct": -0.4824,
+      "change": -3.335,
+      "changePct": -0.838,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:04.000Z",
+      "asOf": "2026-12-30T18:11:23.000Z",
       "source": "Yahoo"
     },
     "TSM": {
-      "price": 342.2,
+      "price": 341.074,
       "prevClose": 342.59,
-      "change": -0.39,
-      "changePct": -0.1138,
+      "change": -1.516,
+      "changePct": -0.4425,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:04.000Z",
+      "asOf": "2026-12-30T18:11:24.000Z",
       "source": "Yahoo"
     },
     "QQQ": {
-      "price": 671.102,
+      "price": 668.7,
       "prevClose": 674.72,
-      "change": -3.618,
-      "changePct": -0.5362,
+      "change": -6.02,
+      "changePct": -0.8922,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:05.000Z",
+      "asOf": "2026-12-30T18:11:25.000Z",
       "source": "Yahoo"
     },
     "SPY": {
-      "price": 731.48,
+      "price": 729.9,
       "prevClose": 736.27,
-      "change": -4.79,
-      "changePct": -0.6506,
+      "change": -6.37,
+      "changePct": -0.8652,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:07.000Z",
+      "asOf": "2026-12-30T18:11:24.000Z",
       "source": "Yahoo"
     },
     "VOO": {
-      "price": 672.492,
+      "price": 671.12,
       "prevClose": 676.87,
-      "change": -4.378,
-      "changePct": -0.6468,
+      "change": -5.75,
+      "changePct": -0.8495,
       "currency": "USD",
-      "asOf": "2026-12-30T17:13:03.000Z",
+      "asOf": "2026-12-30T18:11:25.000Z",
       "source": "Yahoo"
     }
   },
